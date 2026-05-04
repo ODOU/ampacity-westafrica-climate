@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# Climate / geospatial data (too heavy or not redistributable)
+data/
+climate_data/
+*.nc
+*.nc4
+*.grib
+*.grib2
+*.h5
+*.hdf5
+*.zarr/
+
+# Shapefiles (usually redistribute from source)
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+
+# Large intermediate outputs
+results/long_term/
+logs/
+*.log
+
+# Office / thesis docs (confidential)
+*.docx
+*.doc
+*.pdf
+~$*
+
+# Backup / scratch
+*.backup
+*.backup_*
+*.pre_*
+*-Copy*
+*_backup*
+*.bak

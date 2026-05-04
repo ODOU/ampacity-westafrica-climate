@@ -1,0 +1,33 @@
+name: ampacity
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  # Scientific stack
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  # NetCDF / Xarray
+  - xarray
+  - dask
+  - netcdf4
+  - h5netcdf
+  - h5py
+  - cftime
+  # Geospatial
+  - cartopy
+  - geopandas
+  - regionmask
+  - xesmf
+  - shapely
+  # Climate-data tooling (CDO & NCO used in a few pre-processing shell scripts)
+  - nco
+  - cdo
+  # Jupyter
+  - jupyter
+  - notebook
+  - nbconvert
+  # Optional: for docx automation (not strictly required to run the analysis pipeline)
+  # - python-docx

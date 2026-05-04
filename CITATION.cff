@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Climate change impacts on transmission line ampacity in West Africa — analysis code"
+abstract: >
+  Reproducible analysis pipeline for assessing climate-change impacts on
+  overhead-transmission-line ampacity across West Africa, using ERA5 reanalysis
+  (1985–2014) and NEX-GDDP-CMIP6 multi-model-mean projections (2015–2070) under
+  SSP2-4.5 and SSP5-8.5 for the BISON ACSR 382-AL1/49-ST1A conductor.
+type: software
+authors:
+  - family-names: Odou
+    given-names: Thierry
+license: MIT
+version: "1.0.0"
+date-released: "2026-04-18"
+repository-code: "https://github.com/ODOU/ampacity-westafrica-climate"
+keywords:
+  - ampacity
+  - transmission line
+  - climate change
+  - West Africa
+  - ERA5
+  - NEX-GDDP
+  - CMIP6
+  - Harmattan
+  - Sahel
+  - ECOWAS
+  - WAPP
